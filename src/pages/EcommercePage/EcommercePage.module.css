@@ -1,0 +1,14 @@
+.ecommercePage {
+  padding: 2rem 0;
+}
+
+.pageTitle {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+}
+
+.pageDescription {
+  color: #7f8c8d;
+  margin-bottom: 2rem;
+}

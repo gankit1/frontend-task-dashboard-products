@@ -1,0 +1,50 @@
+.userListContainer {
+  width: 100%;
+}
+
+.userGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.userItem {
+  min-height: 100%;
+}
+
+.noResults {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin: 2rem 0;
+}
+
+.loaderContainer {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 0;
+}
+
+.error {
+  padding: 1rem;
+  background-color: #f8d7da;
+  color: #721c24;
+  border-radius: 4px;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .userGrid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .userGrid {
+    grid-template-columns: 1fr;
+  }
+}
