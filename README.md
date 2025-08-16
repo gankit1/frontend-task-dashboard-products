@@ -7,25 +7,25 @@ This project is a frontend assessment that demonstrates skills in React, API int
 
 ## Live Demo
 
-[View the Live Demo](https://your-deployment-url.netlify.app)
+[View the Live Demo](https://frontend-task-dashboard-products.vercel.app/users)
 
 ## Screenshots
 
 ### User Dashboard
 
-![User Dashboard](./screenshots/user-dashboard.png)
+![User Dashboard](./screenshots/Screenshot5.png)
 
 ### User Posts Modal
 
-![User Posts Modal](./screenshots/user-posts-modal.png)
+![User Posts Modal](./screenshots/Screenshot3.png)
 
 ### Product Listing
 
-![Product Listing](./screenshots/product-listing.png)
+![Product Listing](./screenshots/Screenshot2.png)
 
 ### Product Detail
 
-![Product Detail](./screenshots/product-detail.png)
+![Product Detail](./screenshots/Screenshot6.png)
 
 ## Features
 
